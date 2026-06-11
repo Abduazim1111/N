@@ -1,0 +1,21 @@
+@media (max-width:1200px) {
+    .container {
+        max-width: 960px;
+    }
+
+    .navbar {
+        width: 121%;
+    }
+
+    .navbar {
+        width: 121%;
+        height: 100%;
+        background: linear-gradient(to right, #3a1205 0%, #6b2d04 50%, #7a4a08 100%);
+    }
+
+    .video_bg {
+        width: 120%;
+        height: 100%;
+    }
+    
+}
